@@ -1,0 +1,15 @@
+streamlit
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-cloud-pubsub
+google-cloud-run
+google-cloud-dataflow-client
+google-cloud-storage
+google-cloud-build
+google-cloud-bigquery
+google-cloud-logging
+google-cloud-firestore
+streamlit-sortables
+faker
+google-api-python-client
